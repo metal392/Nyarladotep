@@ -1,0 +1,16 @@
+{
+  "name": "azatoth",
+  "version": "1.0.0",
+  "description": "exemplo Js",
+  "license": "ISC",
+  "author": "cthlhu",
+  "type": "module",
+  "main": "connection.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "mysql2": "^3.22.5"
+  },
+  "devDependencies": {}
+}
